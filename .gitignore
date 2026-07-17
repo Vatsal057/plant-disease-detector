@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Data + model weights (trained on Colab, not committed)
+weights/*.pth
+weights/*.json
+plantvillage_raw/
+plantvillage_subset/
+kaggle_raw/
+
+# Kaggle credentials
+kaggle.json
+
+# Tooling caches
+.pytest_cache/
+.ruff_cache/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
