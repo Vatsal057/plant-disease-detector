@@ -2,13 +2,13 @@
 
 > Upload a leaf photo. Get an instant disease diagnosis — with a Grad-CAM heatmap showing exactly which part of the leaf triggered the prediction.
 
-[![CI](https://github.com/your-username/plant-disease-detector/actions/workflows/ci.yml/badge.svg)](https://github.com/your-username/plant-disease-detector/actions/workflows/ci.yml)
+[![CI](https://github.com/vatsal057/plant-disease-detector/actions/workflows/ci.yml/badge.svg)](https://github.com/vatsal057/plant-disease-detector/actions/workflows/ci.yml)
 [![Python 3.11](https://img.shields.io/badge/python-3.11-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
 I built this around a specific frustration: most plant disease classification demos show you a prediction and a confidence score, and that's it. You have no idea whether the model is actually looking at the leaf lesion or at the soil in the background. The Grad-CAM overlay answers that directly — it highlights the image regions that had the highest influence on the prediction. On healthy leaves, the activation spreads uniformly. On diseased ones, it concentrates on the lesion.
 
-**Live demo:** [huggingface.co/spaces/your-username/plant-disease](https://huggingface.co/spaces)
+**Live demo:** [huggingface.co/spaces/vatsal057/plant-disease](https://huggingface.co/spaces)
 
 ---
 
